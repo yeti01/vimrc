@@ -9,6 +9,9 @@ let g:is_posix=1
 
 augroup filetypedetect
 
+" Logging
+autocmd! BufNewFile,BufRead */log*/*            setfiletype sql
+
 " Apache
 autocmd! BufNewFile,BufRead */apache2*/*.conf*  setfiletype apache.xml
 
